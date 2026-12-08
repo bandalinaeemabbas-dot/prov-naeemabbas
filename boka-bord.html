@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <!-- Teckenkodning sa att a, a och o visas ratt -->
+  <meta charset="UTF-8">
+  <!-- Gor sidan responsiv pa mobil och surfplatta -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Kort text om sidan -->
+  <meta name="description" content="Boka bord hos Saffran &amp; Glod i Goteborg - valj datum, tid, antal personer och sarskilda onskemal.">
+  <meta name="author" content="Naeem Abbas">
+  <!-- Titeln syns i flikens namn -->
+  <title>Boka bord | Saffran &amp; Gl&ouml;d</title>
+  <!-- Liten ikon i fliken -->
+  <link rel="icon" type="image/png" href="bilder/favicon.png">
+  <!-- Samma stilmall som alla andra sidor anvander -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ SIDHUVUD ============ -->
+<div class="header">
+  <img src="bilder/logo.svg" alt="Logotyp f&ouml;r Saffran och Gl&ouml;d" class="logo">
+  <h1>Boka bord</h1>
+  <p>Vi h&aring;ller bordet i 15 minuter efter bokad tid</p>
+</div>
+
+<!-- ============ NAVIGATIONSMENY ============ -->
+<!-- Har har Boka bord bade klassen boka och active -->
+<div class="topnav">
+  <a href="index.html">Hem</a>
+  <a href="meny.html">Meny</a>
+  <a href="om-oss.html">Om oss</a>
+  <a href="hitta-oss.html">Hitta oss</a>
+  <a href="boka-bord.html" class="boka active">Boka bord</a>
+</div>
+
+<div class="row">
+
+  <!-- ---------- Vanster kolumn: sjalva formularet ---------- -->
+  <div class="leftcolumn">
+
+    <div class="card">
+      <h2>Bokningsformul&auml;r</h2>
+      <h5>Fyll i f&auml;lten nedan s&aring; bekr&auml;ftar vi din bokning via e-post</h5>
+      <img src="bilder/bord.jpg" alt="Dukade bord i restaurangens matsal">
+
+      <!-- Formularet. Metod post och en fiktiv mottagarsida. -->
+      <!-- Varje falt har ett name. Det namnet skickas med vid submit. -->
+      <form action="#" method="post">
+
+        <!-- Uppgifter om gasten. fieldset ramar in en grupp falt. -->
+        <fieldset>
+          <!-- legend ar rubriken pa gruppen -->
+          <legend>Dina uppgifter</legend>
+
+          <!-- for i label matchar id i input. Da kan man klicka pa texten. -->
+          <label for="namn">F&ouml;r- och efternamn *</label>
+          <!-- required betyder att faltet maste fyllas i -->
+          <input type="text" id="namn" name="namn" placeholder="T.ex. Anna Svensson" required>
+
+          <label for="epost">E-postadress *</label>
+          <!-- type email kontrollerar att adressen ser ratt ut -->
+          <input type="email" id="epost" name="epost" placeholder="namn@exempel.se" required>
+
+          <label for="telefon">Telefonnummer *</label>
+          <!-- type tel ger siffertangentbord pa mobilen -->
+          <input type="tel" id="telefon" name="telefon" placeholder="07X-XXX XX XX" required>
+        </fieldset>
+
+        <!-- Uppgifter om sjalva bokningen -->
+        <fieldset>
+          <legend>Din bokning</legend>
+
+          <label for="datum">Datum *</label>
+          <!-- min gor att man inte kan valja ett datum som redan passerat -->
+          <input type="date" id="datum" name="datum" min="2026-12-01" required>
+
+          <label for="tid">Tid *</label>
+          <!-- step 900 ar 900 sekunder. Tiden hoppar 15 minuter i taget. -->
+          <input type="time" id="tid" name="tid" min="11:00" max="22:00" step="900" required>
+
+          <label for="antal">Antal personer *</label>
+          <!-- select ar en rullgardinsmeny. Varje option ar ett val. -->
+          <select id="antal" name="antal" required>
+            <option value="">&ndash; V&auml;lj antal &ndash;</option>
+            <option value="1">1 person</option>
+            <!-- selected gor att 2 personer ar forvalt -->
+            <option value="2" selected>2 personer</option>
+            <option value="3">3 personer</option>
+            <option value="4">4 personer</option>
+            <option value="5">5 personer</option>
+            <option value="6">6 personer</option>
+            <option value="7">7 personer</option>
+            <option value="8">8 personer</option>
+            <option value="fler">Fler &auml;n 8 &ndash; vi ringer upp dig</option>
+          </select>
+
+          <label for="barnstol">Antal barnstolar</label>
+          <!-- min och max satter granserna. value 0 ar startvardet. -->
+          <input type="number" id="barnstol" name="barnstol" min="0" max="6" value="0">
+
+          <!-- Alternativknappar: endast ett val mojligt -->
+          <!-- Alla fyra har samma name. Darfor hor de ihop i en grupp. -->
+          <label>Var vill ni sitta?</label>
+          <!-- checked gor att matsalen ar forvald -->
+          <input type="radio" id="plats1" name="plats" value="matsal" checked>
+          <label for="plats1" style="display:inline; font-weight:normal;">I matsalen</label><br>
+
+          <input type="radio" id="plats2" name="plats" value="fonster">
+          <label for="plats2" style="display:inline; font-weight:normal;">Vid f&ouml;nstret</label><br>
+
+          <input type="radio" id="plats3" name="plats" value="bar">
+          <label for="plats3" style="display:inline; font-weight:normal;">Vid baren</label><br>
+
+          <input type="radio" id="plats4" name="plats" value="ute">
+          <label for="plats4" style="display:inline; font-weight:normal;">Uteserveringen (maj&ndash;september)</label>
+        </fieldset>
+
+        <!-- Sarskilda onskemal -->
+        <fieldset>
+          <legend>S&auml;rskilda &ouml;nskem&aring;l</legend>
+
+          <!-- Kryssrutor: flera val mojliga -->
+          <!-- De har ocksa samma name, men man kan kryssa i flera. -->
+          <label>Kost och allergier</label>
+          <input type="checkbox" id="vegetarisk" name="kost" value="vegetarisk">
+          <label for="vegetarisk" style="display:inline; font-weight:normal;">Vegetariskt</label><br>
+
+          <input type="checkbox" id="vegansk" name="kost" value="vegansk">
+          <label for="vegansk" style="display:inline; font-weight:normal;">Veganskt</label><br>
+
+          <input type="checkbox" id="glutenfri" name="kost" value="glutenfri">
+          <label for="glutenfri" style="display:inline; font-weight:normal;">Glutenfritt</label><br>
+
+          <input type="checkbox" id="laktosfri" name="kost" value="laktosfri">
+          <label for="laktosfri" style="display:inline; font-weight:normal;">Laktosfritt</label><br>
+
+          <input type="checkbox" id="notfri" name="kost" value="notfri">
+          <label for="notfri" style="display:inline; font-weight:normal;">N&ouml;tallergi</label>
+
+          <label for="tillfalle">G&auml;ller bes&ouml;ket n&aring;got s&auml;rskilt?</label>
+          <select id="tillfalle" name="tillfalle">
+            <option value="vanlig">Vanligt bes&ouml;k</option>
+            <option value="fodelsedag">F&ouml;delsedag</option>
+            <option value="brollop">Br&ouml;llop eller f&ouml;rlovning</option>
+            <option value="foretag">F&ouml;retagsmiddag</option>
+            <option value="annat">Annat</option>
+          </select>
+
+          <label for="meddelande">&Ouml;vriga &ouml;nskem&aring;l</label>
+          <!-- textarea ar ett stort textfalt. rows 5 ar hojden. -->
+          <textarea id="meddelande" name="meddelande" rows="5"
+            placeholder="T.ex. rullstolsplats, tyst bord, t&aring;rta till efter r&auml;tten ..."></textarea>
+        </fieldset>
+
+        <!-- Godkannande och knappar -->
+        <!-- Den har rutan maste kryssas i for att man ska kunna skicka -->
+        <input type="checkbox" id="villkor" name="villkor" value="ja" required>
+        <label for="villkor" style="display:inline; font-weight:normal;">
+          Jag godk&auml;nner att mina uppgifter sparas f&ouml;r att hantera bokningen *
+        </label>
+
+        <p>
+          <!-- submit skickar formularet -->
+          <button type="submit" class="knapp">Skicka bokning</button>
+          <!-- reset tommer alla falt -->
+          <button type="reset" class="knapp" style="background-color:#555;">Rensa formul&auml;ret</button>
+        </p>
+        <p><small>F&auml;lt m&auml;rkta med * m&aring;ste fyllas i.</small></p>
+      </form>
+    </div>
+
+  </div>
+
+  <!-- ---------- Hoger kolumn (smal, 25 procent) ---------- -->
+  <div class="rightcolumn">
+
+    <!-- Regler for bokning -->
+    <div class="card">
+      <h2>Bokningsregler</h2>
+      <ul>
+        <li>Bokning sker tidigast 60 dagar i f&ouml;rv&auml;g</li>
+        <li>Vi h&aring;ller bordet i 15 minuter</li>
+        <li>Avbokning senast 4 timmar innan</li>
+        <li>S&auml;llskap &ouml;ver 8 personer bokas via telefon</li>
+        <li>Bordet &auml;r ert i tv&aring; timmar</li>
+      </ul>
+    </div>
+
+    <!-- Tider i tabell -->
+    <div class="card">
+      <h3>Bokningsbara tider</h3>
+      <table>
+        <caption>N&auml;r du kan boka</caption>
+        <thead>
+          <tr>
+            <th>Dag</th>
+            <th>Tid</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>M&aring;n&ndash;tors</td><td>11.00&ndash;21.00</td></tr>
+          <tr><td>Fredag</td><td>11.00&ndash;23.00</td></tr>
+          <tr><td>L&ouml;rdag</td><td>13.00&ndash;23.00</td></tr>
+          <tr><td>S&ouml;ndag</td><td>13.00&ndash;19.00</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Hjalp -->
+    <div class="card">
+      <h3>Beh&ouml;ver du hj&auml;lp?</h3>
+      <p>Ring oss p&aring; <a href="tel:+46311234568">031-123 45 68</a> mellan kl. 10.00 och 17.00,
+         eller mejla <a href="mailto:bokning@saffranochglod.se">bokning@saffranochglod.se</a>.</p>
+      <img src="bilder/drink-5.jpg" alt="Gr&ouml;n cocktail med basilika i baren">
+    </div>
+
+    <!-- Sociala medier -->
+    <div class="card">
+      <h3>F&ouml;lj oss</h3>
+      <a href="#"><img src="bilder/socm.png" alt="Facebook, X, Instagram och YouTube" class="socialbild"></a>
+    </div>
+
+  </div>
+</div>
+
+<!-- ============ SIDFOT ============ -->
+<!-- Sidfoten ar likadan pa alla sidor -->
+<div class="footer">
+
+  <!-- Del 1: adress och kontakt -->
+  <div class="footer-del">
+    <h3>Saffran &amp; Gl&ouml;d</h3>
+    <ul>
+      <li>Storgatan 12</li>
+      <li>411 38 G&ouml;teborg</li>
+      <li>Telefon: 031-123 45 67</li>
+      <li>E-post: info@saffranochglod.se</li>
+    </ul>
+  </div>
+
+  <!-- Del 2: oppettider -->
+  <div class="footer-del">
+    <h3>&Ouml;ppettider</h3>
+    <ul>
+      <li>M&aring;ndag&ndash;torsdag: 11.00&ndash;22.00</li>
+      <li>Fredag: 11.00&ndash;24.00</li>
+      <li>L&ouml;rdag: 13.00&ndash;24.00</li>
+      <li>S&ouml;ndag: 13.00&ndash;20.00</li>
+    </ul>
+  </div>
+
+  <!-- Del 3: sociala medier. Bilden ar en lank som inte leder nagonstans. -->
+  <div class="footer-del">
+    <h3>Sociala medier</h3>
+    <a href="#"><img src="bilder/socm.png" alt="Facebook, X, Instagram och YouTube" class="socialbild"></a>
+  </div>
+
+  <!-- Raden langst ner om vem som ager sidan -->
+  <p class="copyright">&copy; 2026 Saffran &amp; Gl&ouml;d AB &ndash; Alla r&auml;ttigheter f&ouml;rbeh&aring;llna. Webbplats skapad av Naeem Abbas.</p>
+</div>
+
+</body>
+</html>

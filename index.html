@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <!-- Teckenkodning sa att a, a och o visas ratt -->
+  <meta charset="UTF-8">
+  <!-- Gor sidan responsiv pa mobil och surfplatta -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Kort text om sidan. Den kan visas i Google. -->
+  <meta name="description" content="Saffran &amp; Glod - restaurang i Goteborg med grillad mat, dagens ratt och hemlagade desserter.">
+  <!-- Vem som har gjort sidan -->
+  <meta name="author" content="Naeem Abbas">
+  <!-- Ord som beskriver sidan -->
+  <meta name="keywords" content="restaurang, Goteborg, dagens ratt, boka bord, meny">
+  <!-- Titeln syns uppe i webblasarens flik -->
+  <title>Saffran &amp; Gl&ouml;d | Restaurang i G&ouml;teborg</title>
+  <!-- Favicon (liten ikon i webblasarens flik) -->
+  <link rel="icon" type="image/png" href="bilder/favicon.png">
+  <!-- Extern stilmall som alla sidor delar pa -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ SIDHUVUD med bakgrundsbild och logotyp ============ -->
+<div class="header">
+  <!-- Logotypen. Texten i alt las upp om bilden inte syns. -->
+  <img src="bilder/logo.svg" alt="Logotyp f&ouml;r Saffran och Gl&ouml;d" class="logo">
+  <!-- h1 ar sidans viktigaste rubrik. Den finns bara en gang. -->
+  <h1>Saffran &amp; Gl&ouml;d</h1>
+  <p>Eld, kryddor och sm&aring; mirakel &ndash; mitt i G&ouml;teborg sedan 2014</p>
+</div>
+
+<!-- ============ NAVIGATIONSMENY ============ -->
+<!-- Samma lankar finns pa alla sidor. Klassen active visar var man ar. -->
+<div class="topnav">
+  <a href="index.html" class="active">Hem</a>
+  <a href="meny.html">Meny</a>
+  <a href="om-oss.html">Om oss</a>
+  <a href="hitta-oss.html">Hitta oss</a>
+  <a href="boka-bord.html" class="boka">Boka bord</a>
+</div>
+
+<!-- ============ HUVUDINNEHALL: tva kolumner ============ -->
+<!-- Klassen row haller ihop de tva kolumnerna -->
+<div class="row">
+
+  <!-- ---------- Vanster kolumn (bred, 75 procent) ---------- -->
+  <div class="leftcolumn">
+
+    <!-- Valkomstartikel. Varje card ar en vit ruta med innehall. -->
+    <div class="card">
+      <h2>V&auml;lkommen till Saffran &amp; Gl&ouml;d</h2>
+      <!-- h5 anvands som liten gra underrubrik med datum -->
+      <h5>Publicerad 1 december 2026</h5>
+      <img src="bilder/mat1.jpg" alt="Grillad entrec&ocirc;te som serveras p&aring; gl&ouml;dhet sten">
+      <p>Hos oss f&aring;r du mat lagad &ouml;ver &ouml;ppen eld. Vi grillar p&aring; kol och bj&ouml;rkved,
+         kryddar med saffran, spiskummin och chili, och serverar allt i en varm matsal med plats f&ouml;r 70 g&auml;ster.</p>
+      <p>K&ouml;ket leds av Marco Ferrari som har arbetat i Bologna, Lissabon och Istanbul innan han landade
+         p&aring; Storgatan 12. Alla r&auml;tter lagas fr&aring;n grunden varje dag &ndash; inget f&auml;rdigt, inget uppv&auml;rmt.
+         R&aring;varorna k&ouml;per vi fr&aring;n odlare i V&auml;stra G&ouml;taland och fisken kommer direkt fr&aring;n
+         fiskauktionen i G&ouml;teborg samma morgon.</p>
+      <p>Kom in p&aring; en snabb lunch, en l&aring;ng middag eller bara ett glas vin i baren. <a href="boka-bord.html">Boka ditt bord h&auml;r.</a></p>
+    </div>
+
+    <!-- Dagens ratt + tabell over veckans lunch -->
+    <div class="card">
+      <h2>Dagens r&auml;tt</h2>
+      <h5>Serveras alla vardagar kl. 11.00&ndash;14.00</h5>
+      <img src="bilder/dinner-1.jpg" alt="Teriyakikyckling med salladsk&aring;l och morot">
+      <!-- Klassen pris gor en rod etikett runt priset -->
+      <p class="pris">135 kr</p>
+      <p><strong>Teriyakikyckling med krispig k&aring;lsallad.</strong> Marinerad kycklingl&aring;rfil&eacute; grillad
+         &ouml;ver kol, sesamfr&ouml;n, riven morot och en klyfta citron. I priset ing&aring;r salladsbuff&eacute;,
+         nybakat br&ouml;d, sm&ouml;r och kaffe.</p>
+
+      <!-- Tabell: veckans lunchmeny -->
+      <table>
+        <!-- caption ar tabellens rubrik -->
+        <caption>Veckans lunch &ndash; vecka 49</caption>
+        <!-- thead ar den morka raden langst upp -->
+        <thead>
+          <tr>
+            <th>Dag</th>
+            <th>R&auml;tt</th>
+            <th>Pris</th>
+          </tr>
+        </thead>
+        <!-- tbody ar sjalva innehallet. En tr ar en rad. -->
+        <tbody>
+          <tr>
+            <td>M&aring;ndag</td>
+            <td>Teriyakikyckling med k&aring;lsallad</td>
+            <td>135 kr</td>
+          </tr>
+          <tr>
+            <td>Tisdag</td>
+            <td>Spaghetti carbonara med burrata</td>
+            <td>129 kr</td>
+          </tr>
+          <tr>
+            <td>Onsdag</td>
+            <td>Oxfil&eacute; med sparris och r&ouml;dvinssky</td>
+            <td>159 kr</td>
+          </tr>
+          <tr>
+            <td>Torsdag</td>
+            <td>Friterad kyckling med citronmajonn&auml;s</td>
+            <td>125 kr</td>
+          </tr>
+          <tr>
+            <td>Fredag</td>
+            <td>Omelett med svamp, tomat och chorizo</td>
+            <td>119 kr</td>
+          </tr>
+        </tbody>
+      </table>
+      <p><a href="meny.html">Se hela matmenyn</a></p>
+    </div>
+
+    <!-- Nyhetsartikel -->
+    <div class="card">
+      <h2>Nyhet: kv&auml;llsbuff&eacute; varje l&ouml;rdag</h2>
+      <h5>Publicerad 20 november 2026</h5>
+      <img src="bilder/dessert-2.jpg" alt="Jordgubbstrifle i h&ouml;ga glas med vispgr&auml;dde">
+      <p>Fr&aring;n och med januari 2027 dukar vi upp en kv&auml;llsbuff&eacute; varje l&ouml;rdag mellan
+         kl. 17.00 och 21.00. T&aring;rtor, trifle och chokladfondant ing&aring;r i priset p&aring; 295 kr per person.
+         Barn under 12 &aring;r &auml;ter f&ouml;r halva priset.</p>
+      <p>Antalet platser &auml;r begr&auml;nsat till 40 g&auml;ster, s&aring; boka g&auml;rna i god tid.</p>
+    </div>
+
+  </div>
+
+  <!-- ---------- Hoger kolumn (smal, 25 procent) ---------- -->
+  <div class="rightcolumn">
+
+    <!-- Oppettider som vanlig lista -->
+    <div class="card">
+      <h2>&Ouml;ppettider</h2>
+      <img src="bilder/bord.jpg" alt="Dukade bord i restaurangens matsal">
+      <!-- ul ar en punktlista. Ordningen spelar ingen roll. -->
+      <ul>
+        <li>M&aring;ndag&ndash;torsdag: 11.00&ndash;22.00</li>
+        <li>Fredag: 11.00&ndash;24.00</li>
+        <li>L&ouml;rdag: 13.00&ndash;24.00</li>
+        <li>S&ouml;ndag: 13.00&ndash;20.00</li>
+        <li>R&ouml;da dagar: st&auml;ngt</li>
+      </ul>
+      <p>K&ouml;ket st&auml;nger en timme innan restaurangen.</p>
+    </div>
+
+    <!-- Darfor valjer gasterna oss - numrerad lista -->
+    <div class="card">
+      <h3>D&auml;rf&ouml;r v&auml;ljer g&auml;sterna oss</h3>
+      <!-- ol ar en numrerad lista. Den raknar 1, 2, 3. -->
+      <ol>
+        <li>Allt lagas fr&aring;n grunden varje dag</li>
+        <li>Grillat &ouml;ver riktig kol och ved</li>
+        <li>Vegetariska och glutenfria alternativ</li>
+        <li>Fem minuters promenad fr&aring;n Centralstationen</li>
+        <li>Egen barnmeny</li>
+      </ol>
+    </div>
+
+    <!-- Bildgalleri. Elementet har tva klasser: card och galleri. -->
+    <div class="card galleri">
+      <h3>Fr&aring;n v&aring;rt k&ouml;k</h3>
+      <img src="bilder/lunch-6.jpg" alt="Oxfil&eacute; med sparris och r&ouml;dvinssky">
+      <img src="bilder/wine-3.jpg" alt="Glas med r&ouml;tt vin och vindruvor">
+      <img src="bilder/drink-5.jpg" alt="Gr&ouml;n cocktail med basilika">
+    </div>
+
+    <!-- Sociala medier -->
+    <div class="card">
+      <h3>F&ouml;lj oss</h3>
+      <p>Vi l&auml;gger upp dagens r&auml;tt varje morgon. Tagga dina bilder med #saffranochglod.</p>
+      <a href="#"><img src="bilder/socm.png" alt="Ikoner f&ouml;r Facebook, X, Instagram och YouTube" class="socialbild"></a>
+    </div>
+
+  </div>
+</div>
+
+<!-- ============ SIDFOT ============ -->
+<!-- Sidfoten har tre delar bredvid varandra -->
+<div class="footer">
+
+  <!-- Del 1: adress och kontakt -->
+  <div class="footer-del">
+    <h3>Saffran &amp; Gl&ouml;d</h3>
+    <ul>
+      <li>Storgatan 12</li>
+      <li>411 38 G&ouml;teborg</li>
+      <li>Telefon: 031-123 45 67</li>
+      <li>E-post: info@saffranochglod.se</li>
+    </ul>
+  </div>
+
+  <!-- Del 2: oppettider -->
+  <div class="footer-del">
+    <h3>&Ouml;ppettider</h3>
+    <ul>
+      <li>M&aring;ndag&ndash;torsdag: 11.00&ndash;22.00</li>
+      <li>Fredag: 11.00&ndash;24.00</li>
+      <li>L&ouml;rdag: 13.00&ndash;24.00</li>
+      <li>S&ouml;ndag: 13.00&ndash;20.00</li>
+    </ul>
+  </div>
+
+  <!-- Del 3: sociala medier -->
+  <div class="footer-del">
+    <h3>Sociala medier</h3>
+    <!-- Bilderna ar lankar som inte leder nagonstans. Darfor star det # i href. -->
+    <a href="#"><img src="bilder/socm.png" alt="Facebook, X, Instagram och YouTube" class="socialbild"></a>
+  </div>
+
+  <!-- Raden langst ner om vem som ager sidan -->
+  <p class="copyright">&copy; 2026 Saffran &amp; Gl&ouml;d AB &ndash; Alla r&auml;ttigheter f&ouml;rbeh&aring;llna. Webbplats skapad av Naeem Abbas.</p>
+</div>
+
+</body>
+</html>

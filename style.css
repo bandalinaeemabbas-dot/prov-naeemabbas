@@ -1,0 +1,405 @@
+/* =========================================================
+   Saffran & Glod - gemensam stilmall for hela webbplatsen
+   Bygger vidare pa skelettets layout (header, topnav,
+   leftcolumn, rightcolumn, card, footer).
+   ========================================================= */
+
+/* Alla element raknar med padding och ram i sin bredd */
+* {
+  box-sizing: border-box;
+}
+
+/* ---------- Grundinstallningar for sidan ---------- */
+/* Det som stalls in har arvs ner till hela sidan */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 10px;
+  margin: 0;
+  background: #f1f1f1;
+  color: #2b2b2b;
+  /* Luft mellan radarna sa texten blir lattare att lasa */
+  line-height: 1.6;
+}
+
+/* Rubriker far en serif-stil sa de matchar logotypen */
+h1, h2, h3 {
+  font-family: Georgia, 'Times New Roman', serif;
+  color: #1b1612;
+}
+
+/* ---------- Sidhuvud med bakgrundsbild ---------- */
+.header {
+  padding: 40px 30px;
+  text-align: center;
+  /* Morkt lager ovanpa bilden sa texten syns tydligt */
+  background-image: linear-gradient(rgba(20, 16, 12, 0.72), rgba(20, 16, 12, 0.72)),
+                    url("bilder/bg_1.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #f6ece0;
+}
+
+/* Logotypen placeras hogst upp i hedern */
+.header .logo {
+  width: 340px;
+  max-width: 85%;
+  height: auto;
+  display: block;
+  margin: 0 auto 10px auto;
+}
+
+/* Stor rubrik med restaurangens namn */
+.header h1 {
+  font-size: 50px;
+  margin: 10px 0 5px 0;
+  color: #f6d98a;
+  /* Lite mellanrum mellan bokstaverna */
+  letter-spacing: 2px;
+}
+
+/* Slogan under restaurangnamnet */
+.header p {
+  margin: 0;
+  font-size: 18px;
+  letter-spacing: 1px;
+  color: #e9dfcf;
+}
+
+/* ---------- Navigationsmenyn hogst upp ---------- */
+/* overflow hidden behovs eftersom lankarna inuti anvander float */
+.topnav {
+  overflow: hidden;
+  background-color: #1b1612;
+}
+
+/* Lankarna i menyn. float left lagger dem i rad. */
+.topnav a {
+  float: left;
+  display: block;
+  color: #f2f2f2;
+  text-align: center;
+  padding: 14px 16px;
+  /* Tar bort strecket under lankarna */
+  text-decoration: none;
+  font-size: 16px;
+}
+
+/* Fargbyte nar muspekaren ar over en lank */
+.topnav a:hover {
+  background-color: #e0ab4a;
+  color: #1b1612;
+}
+
+/* Markerar vilken sida besokaren star pa just nu */
+.topnav a.active {
+  background-color: #e0ab4a;
+  color: #1b1612;
+}
+
+/* Knappen "Boka bord" langst till hoger */
+.topnav a.boka {
+  float: right;
+  background-color: #8c2f1f;
+  color: #fff;
+}
+
+.topnav a.boka:hover {
+  background-color: #e0ab4a;
+  color: #1b1612;
+}
+
+/* ---------- Tva olika breda kolumner bredvid varandra ---------- */
+/* Vanster kolumn - huvudinnehallet */
+.leftcolumn {
+  float: left;
+  width: 75%;
+}
+
+/* Hoger kolumn - sidoinnehall */
+.rightcolumn {
+  float: left;
+  width: 25%;
+  background-color: #f1f1f1;
+  padding-left: 20px;
+}
+
+/* ---------- Kort som innehallet ligger i ---------- */
+.card {
+  background-color: white;
+  padding: 20px;
+  margin-top: 20px;
+  /* Svag skugga sa att kortet ser ut att ligga ovanpa bakgrunden */
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+}
+
+/* Rubriken i kortet far en gul linje under sig */
+.card h2 {
+  margin-top: 0;
+  border-bottom: 3px solid #e0ab4a;
+  padding-bottom: 8px;
+  /* inline-block gor att linjen bara blir sa bred som texten */
+  display: inline-block;
+}
+
+/* Liten grarad underrubrik, t.ex. datum */
+.card h5 {
+  color: #777;
+  font-weight: normal;
+  margin-top: 0;
+}
+
+/* Alla bilder inuti korten fyller bredden */
+.card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin-bottom: 10px;
+}
+
+/* Rensar floatarna efter kolumnerna sa sidfoten inte hamnar fel */
+.row::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* ---------- Pris-etikett som anvands i menyn ---------- */
+.pris {
+  display: inline-block;
+  background-color: #8c2f1f;
+  color: #fff;
+  font-weight: bold;
+  padding: 4px 12px;
+  margin-bottom: 8px;
+}
+
+/* ---------- Tabeller (veckans lunch, prislista, oppettider) ---------- */
+table {
+  width: 100%;
+  /* Gor att cellerna delar kantlinje i stallet for dubbla linjer */
+  border-collapse: collapse;
+  margin: 15px 0;
+}
+
+/* Tabellens rubrik ovanfor sjalva tabellen */
+caption {
+  text-align: left;
+  font-weight: bold;
+  padding-bottom: 8px;
+  color: #1b1612;
+}
+
+/* Alla celler i tabellen far ram och luft */
+th, td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+}
+
+/* Rubrikcellerna far mork bakgrund */
+th {
+  background-color: #1b1612;
+  color: #f6d98a;
+}
+
+/* Varannan rad far en ljus bakgrund sa tabellen blir latt att lasa */
+tbody tr:nth-child(even) {
+  background-color: #faf6ef;
+}
+
+/* ---------- Listor ---------- */
+.card ul,
+.card ol {
+  padding-left: 22px;
+}
+
+.card li {
+  margin-bottom: 6px;
+}
+
+/* ---------- Bildgalleri i hoger kolumn ---------- */
+.galleri img {
+  margin-bottom: 10px;
+}
+
+/* ---------- Personalkort pa sidan "Om oss" ---------- */
+/* Fyra kort pa en rad: 4 x 25 procent blir 100 procent */
+.personal {
+  float: left;
+  width: 25%;
+  padding: 8px;
+  text-align: center;
+}
+
+.personal img {
+  width: 100%;
+  height: auto;
+}
+
+.personal p {
+  margin: 5px 0 0 0;
+  font-size: 14px;
+}
+
+/* ---------- Formular pa sidan "Boka bord" ---------- */
+/* display block gor att varje etikett ligger pa egen rad */
+label {
+  display: block;
+  margin-top: 14px;
+  font-weight: bold;
+}
+
+/* Alla textfalt far samma utseende. De raknas upp med komma. */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+input[type="time"],
+input[type="number"],
+select,
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
+}
+
+/* Ramen runt varje grupp av falt */
+fieldset {
+  border: 1px solid #ddd;
+  margin: 20px 0;
+  padding: 10px 20px 20px 20px;
+}
+
+/* Rubriken som ligger i ramens kant */
+legend {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 20px;
+  padding: 0 8px;
+  color: #8c2f1f;
+}
+
+/* Knappen som skickar bokningen */
+.knapp {
+  background-color: #8c2f1f;
+  color: #fff;
+  border: none;
+  padding: 14px 28px;
+  margin-top: 20px;
+  font-size: 16px;
+  /* Muspekaren blir en hand over knappen */
+  cursor: pointer;
+}
+
+/* Knappen byter farg nar man har musen over den */
+.knapp:hover {
+  background-color: #e0ab4a;
+  color: #1b1612;
+}
+
+/* ---------- Inbakad Google-karta ---------- */
+/* Kartan fyller hela bredden och har en fast hojd */
+.karta iframe {
+  width: 100%;
+  height: 400px;
+  /* 0 tar bort ramen som iframe har som standard */
+  border: 0;
+}
+
+/* ---------- Sidfot ---------- */
+.footer {
+  padding: 25px 20px;
+  text-align: center;
+  background: #1b1612;
+  color: #e9dfcf;
+  margin-top: 20px;
+}
+
+.footer h2,
+.footer h3 {
+  color: #f6d98a;
+}
+
+/* Tre kolumner i sidfoten: 3 x 33.33 procent blir nastan 100 */
+.footer-del {
+  float: left;
+  width: 33.33%;
+  padding: 10px;
+  text-align: left;
+}
+
+/* list-style none tar bort punkterna i sidfotens listor */
+.footer-del ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Bilderna for sociala medier - lankarna leder inte nagonstans */
+.socialbild {
+  width: 190px;
+  max-width: 100%;
+  height: auto;
+  margin-top: 5px;
+}
+
+/* Rensar floatarna i sidfoten */
+.footer::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+.copyright {
+  clear: both;
+  padding-top: 15px;
+  border-top: 1px solid #3a3029;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+/* =========================================================
+   Responsiv layout
+   En media query andrar stilen nar skarmen ar smal.
+   ========================================================= */
+
+/* Under 800px laggs kolumnerna pa varandra i stallet for bredvid */
+@media screen and (max-width: 800px) {
+  .leftcolumn, .rightcolumn {
+    width: 100%;
+    padding: 0;
+  }
+
+  .footer-del {
+    width: 100%;
+  }
+
+  .personal {
+    width: 50%;
+  }
+
+  /* Mindre rubrik sa den far plats pa en liten skarm */
+  .header h1 {
+    font-size: 34px;
+  }
+}
+
+/* Under 400px staplas aven menylankarna pa varandra */
+@media screen and (max-width: 400px) {
+  .topnav a {
+    float: none;
+    width: 100%;
+  }
+
+  .topnav a.boka {
+    float: none;
+    width: 100%;
+  }
+
+  .personal {
+    width: 100%;
+  }
+}

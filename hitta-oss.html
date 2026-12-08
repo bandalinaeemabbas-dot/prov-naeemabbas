@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <!-- Teckenkodning sa att a, a och o visas ratt -->
+  <meta charset="UTF-8">
+  <!-- Gor sidan responsiv pa mobil och surfplatta -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Kort text om sidan -->
+  <meta name="description" content="Hitta till Saffran &amp; Glod pa Storgatan 12 i Goteborg - adress, karta, telefonnummer och kollektivtrafik.">
+  <meta name="author" content="Naeem Abbas">
+  <!-- Titeln syns i flikens namn -->
+  <title>Hitta oss | Saffran &amp; Gl&ouml;d</title>
+  <!-- Liten ikon i fliken -->
+  <link rel="icon" type="image/png" href="bilder/favicon.png">
+  <!-- Samma stilmall som alla andra sidor anvander -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ SIDHUVUD ============ -->
+<div class="header">
+  <img src="bilder/logo.svg" alt="Logotyp f&ouml;r Saffran och Gl&ouml;d" class="logo">
+  <h1>Hitta oss</h1>
+  <p>Storgatan 12, mitt i G&ouml;teborg</p>
+</div>
+
+<!-- ============ NAVIGATIONSMENY ============ -->
+<!-- Har har Hitta oss klassen active, eftersom vi star pa den sidan -->
+<div class="topnav">
+  <a href="index.html">Hem</a>
+  <a href="meny.html">Meny</a>
+  <a href="om-oss.html">Om oss</a>
+  <a href="hitta-oss.html" class="active">Hitta oss</a>
+  <a href="boka-bord.html" class="boka">Boka bord</a>
+</div>
+
+<div class="row">
+
+  <!-- ---------- Vanster kolumn ---------- -->
+  <div class="leftcolumn">
+
+    <!-- Inbakad karta fran Google Maps -->
+    <div class="card karta">
+      <h2>Karta</h2>
+      <h5>Storgatan 12, 411 38 G&ouml;teborg</h5>
+      <!-- En iframe visar en annan sida inuti var sida. Har kartan. -->
+      <!-- loading lazy betyder att kartan laddas forst nar man skrollar dit. -->
+      <iframe
+        src="https://maps.google.com/maps?q=Storgatan%2012%2C%20411%2038%20G%C3%B6teborg&amp;z=16&amp;output=embed"
+        title="Karta som visar var Saffran och Gl&ouml;d ligger"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        allowfullscreen></iframe>
+      <!-- target blank oppnar lanken i en ny flik -->
+      <p>Fungerar inte kartan?
+         <a href="https://maps.google.com/?q=Storgatan+12,+411+38+G%C3%B6teborg" target="_blank" rel="noopener">&Ouml;ppna kartan i Google Maps</a>
+      </p>
+    </div>
+
+    <!-- Kontaktuppgifter i tabell -->
+    <div class="card">
+      <h2>Kontakt</h2>
+      <table>
+        <caption>S&aring; n&aring;r du oss</caption>
+        <tbody>
+          <tr>
+            <th>Bes&ouml;ksadress</th>
+            <td>Storgatan 12, 411 38 G&ouml;teborg</td>
+          </tr>
+          <tr>
+            <th>Postadress</th>
+            <td>Box 1412, 401 27 G&ouml;teborg</td>
+          </tr>
+          <!-- tel: gor att man kan ringa direkt fran mobilen -->
+          <tr>
+            <th>Telefon</th>
+            <td><a href="tel:+46311234567">031-123 45 67</a></td>
+          </tr>
+          <tr>
+            <th>Bokning</th>
+            <td><a href="tel:+46311234568">031-123 45 68</a></td>
+          </tr>
+          <!-- mailto: oppnar e-postprogrammet -->
+          <tr>
+            <th>E-post</th>
+            <td><a href="mailto:info@saffranochglod.se">info@saffranochglod.se</a></td>
+          </tr>
+          <tr>
+            <th>Organisationsnummer</th>
+            <td>556712-4489</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>Vill du boka direkt? G&aring; till <a href="boka-bord.html">bokningsformul&auml;ret</a>.</p>
+    </div>
+
+    <!-- Hur man tar sig hit -->
+    <div class="card">
+      <h2>S&aring; tar du dig hit</h2>
+      <img src="bilder/bord.jpg" alt="Matsalen hos Saffran och Gl&ouml;d">
+
+      <!-- Tre underrubriker med en lista under varje -->
+      <h3>Kollektivtrafik</h3>
+      <ul>
+        <li>Sp&aring;rvagn 2, 6 och 11 &ndash; h&aring;llplats Dom kyrkan, 200 meter</li>
+        <li>Buss 16 och 25 &ndash; h&aring;llplats Gr&ouml;nsakstorget, 350 meter</li>
+        <li>G&ouml;teborgs Centralstation &ndash; 5 minuters promenad</li>
+      </ul>
+
+      <h3>Med bil</h3>
+      <ul>
+        <li>Parkeringshus Nordstan, 400 meter</li>
+        <li>Gatuparkering p&aring; Storgatan, avgift 09.00&ndash;18.00</li>
+        <li>Tv&aring; laddplatser f&ouml;r elbil utanf&ouml;r entr&eacute;n</li>
+      </ul>
+
+      <h3>Tillg&auml;nglighet</h3>
+      <ul>
+        <li>Hela restaurangen ligger i markplan</li>
+        <li>Ramp vid entr&eacute;n och breda d&ouml;rrar</li>
+        <li>Tillg&auml;nglighetsanpassad toalett</li>
+        <li>Ledarhundar &auml;r v&auml;lkomna</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <!-- ---------- Hoger kolumn (smal, 25 procent) ---------- -->
+  <div class="rightcolumn">
+
+    <!-- Oppettider -->
+    <div class="card">
+      <h2>&Ouml;ppettider</h2>
+      <table>
+        <caption>Vi har &ouml;ppet</caption>
+        <thead>
+          <tr>
+            <th>Dag</th>
+            <th>Tid</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>M&aring;ndag</td><td>11.00&ndash;22.00</td></tr>
+          <tr><td>Tisdag</td><td>11.00&ndash;22.00</td></tr>
+          <tr><td>Onsdag</td><td>11.00&ndash;22.00</td></tr>
+          <tr><td>Torsdag</td><td>11.00&ndash;22.00</td></tr>
+          <tr><td>Fredag</td><td>11.00&ndash;24.00</td></tr>
+          <tr><td>L&ouml;rdag</td><td>13.00&ndash;24.00</td></tr>
+          <tr><td>S&ouml;ndag</td><td>13.00&ndash;20.00</td></tr>
+        </tbody>
+      </table>
+      <p>K&ouml;ket st&auml;nger en timme innan restaurangen.</p>
+    </div>
+
+    <!-- Bra att veta -->
+    <div class="card">
+      <h3>Bra att veta</h3>
+      <ul>
+        <li>Vi tar endast kort och Swish</li>
+        <li>St&ouml;rre s&auml;llskap &auml;n 8 personer bokas via telefon</li>
+        <li>Garderob finns i entr&eacute;n</li>
+        <li>Gratis wifi f&ouml;r g&auml;ster</li>
+      </ul>
+    </div>
+
+    <!-- Sociala medier -->
+    <div class="card">
+      <h3>F&ouml;lj oss</h3>
+      <a href="#"><img src="bilder/socm.png" alt="Facebook, X, Instagram och YouTube" class="socialbild"></a>
+    </div>
+
+  </div>
+</div>
+
+<!-- ============ SIDFOT ============ -->
+<!-- Sidfoten ar likadan pa alla sidor -->
+<div class="footer">
+
+  <!-- Del 1: adress och kontakt -->
+  <div class="footer-del">
+    <h3>Saffran &amp; Gl&ouml;d</h3>
+    <ul>
+      <li>Storgatan 12</li>
+      <li>411 38 G&ouml;teborg</li>
+      <li>Telefon: 031-123 45 67</li>
+      <li>E-post: info@saffranochglod.se</li>
+    </ul>
+  </div>
+
+  <!-- Del 2: oppettider -->
+  <div class="footer-del">
+    <h3>&Ouml;ppettider</h3>
+    <ul>
+      <li>M&aring;ndag&ndash;torsdag: 11.00&ndash;22.00</li>
+      <li>Fredag: 11.00&ndash;24.00</li>
+      <li>L&ouml;rdag: 13.00&ndash;24.00</li>
+      <li>S&ouml;ndag: 13.00&ndash;20.00</li>
+    </ul>
+  </div>
+
+  <!-- Del 3: sociala medier. Bilden ar en lank som inte leder nagonstans. -->
+  <div class="footer-del">
+    <h3>Sociala medier</h3>
+    <a href="#"><img src="bilder/socm.png" alt="Facebook, X, Instagram och YouTube" class="socialbild"></a>
+  </div>
+
+  <!-- Raden langst ner om vem som ager sidan -->
+  <p class="copyright">&copy; 2026 Saffran &amp; Gl&ouml;d AB &ndash; Alla r&auml;ttigheter f&ouml;rbeh&aring;llna. Webbplats skapad av Naeem Abbas.</p>
+</div>
+
+</body>
+</html>

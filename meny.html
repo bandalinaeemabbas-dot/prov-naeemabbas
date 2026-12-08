@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <!-- Teckenkodning sa att a, a och o visas ratt -->
+  <meta charset="UTF-8">
+  <!-- Gor sidan responsiv pa mobil och surfplatta -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Kort text om sidan -->
+  <meta name="description" content="Matmenyn hos Saffran &amp; Glod - dagens ratt, grillat, pasta och desserter med priser.">
+  <meta name="author" content="Naeem Abbas">
+  <!-- Titeln syns i flikens namn -->
+  <title>Meny | Saffran &amp; Gl&ouml;d</title>
+  <!-- Liten ikon i fliken -->
+  <link rel="icon" type="image/png" href="bilder/favicon.png">
+  <!-- Samma stilmall som alla andra sidor anvander -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ SIDHUVUD ============ -->
+<div class="header">
+  <img src="bilder/logo.svg" alt="Logotyp f&ouml;r Saffran och Gl&ouml;d" class="logo">
+  <h1>V&aring;r meny</h1>
+  <p>Lagat fr&aring;n grunden &ndash; varje dag</p>
+</div>
+
+<!-- ============ NAVIGATIONSMENY ============ -->
+<!-- Har har Meny klassen active, eftersom vi star pa den sidan -->
+<div class="topnav">
+  <a href="index.html">Hem</a>
+  <a href="meny.html" class="active">Meny</a>
+  <a href="om-oss.html">Om oss</a>
+  <a href="hitta-oss.html">Hitta oss</a>
+  <a href="boka-bord.html" class="boka">Boka bord</a>
+</div>
+
+<div class="row">
+
+  <!-- ---------- Vanster kolumn: ratterna ---------- -->
+  <div class="leftcolumn">
+
+    <!-- Dagens ratt -->
+    <div class="card">
+      <h2>Dagens r&auml;tt</h2>
+      <h5>M&aring;ndag 1 december 2026, kl. 11.00&ndash;14.00</h5>
+      <img src="bilder/dinner-1.jpg" alt="Teriyakikyckling med salladsk&aring;l, morot och citron">
+      <!-- Priset far en rod etikett genom klassen pris -->
+      <p class="pris">135 kr</p>
+      <h3>Teriyakikyckling med krispig k&aring;lsallad</h3>
+      <p>Kycklingl&aring;rfil&eacute; marinerad i soja, ingef&auml;ra och honung, grillad &ouml;ver kol och
+         str&ouml;dd med rostade sesamfr&ouml;n. Serveras med riven morot, finstrimlad vitk&aring;l,
+         babyspenat och en klyfta citron.</p>
+      <p>I lunchpriset ing&aring;r salladsbuff&eacute;, nybakat surdegsbr&ouml;d, sm&ouml;r, l&auml;ttdryck och kaffe.</p>
+    </div>
+
+    <!-- Ovriga ratter som gasten kan valja -->
+    <div class="card">
+      <h2>Fr&aring;n grillen och k&ouml;ket</h2>
+      <h5>Serveras hela dagen</h5>
+
+      <!-- Varje ratt har samma uppbyggnad: bild, pris, rubrik och text -->
+      <img src="bilder/lunch-6.jpg" alt="Grillad oxfil&eacute; med sparris och r&ouml;dvinssky">
+      <p class="pris">265 kr</p>
+      <h3>Grillad oxfil&eacute;</h3>
+      <p>200 gram oxfil&eacute; grillad &ouml;ver kol, serverad med gr&ouml;n sparris, ugnsbakad tomat med
+         vitl&ouml;ksstr&ouml;br&ouml;d och en kraftig r&ouml;dvinssky. V&auml;lj mellan pommes, klyftpotatis
+         eller potatisgratäng.</p>
+
+      <img src="bilder/dinner-5.jpg" alt="Spaghetti carbonara med burrata och persilja">
+      <p class="pris">189 kr</p>
+      <h3>Spaghetti carbonara med burrata</h3>
+      <p>F&auml;rsk spaghetti, &auml;ggula, pecorino och svartpeppar. Toppas med lufttorkad skinka,
+         kr&auml;mig burrata och bladpersilja. Finns &auml;ven som vegetarisk variant med
+         r&ouml;kt svamp i st&auml;llet f&ouml;r skinka.</p>
+
+      <img src="bilder/lunch-3.jpg" alt="Friterad kyckling med citronmajonn&auml;s och sallad">
+      <p class="pris">165 kr</p>
+      <h3>Friterad kyckling med citronmajonn&auml;s</h3>
+      <p>Kycklingbitar marinerade i soja och vitl&ouml;k, panerade i potatismj&ouml;l och friterade
+         till krispiga. Serveras med hemr&ouml;rd citronmajonn&auml;s, frisésallad och citron.</p>
+
+      <img src="bilder/dinner-3.jpg" alt="Omelett med svamp, tomat och chorizo">
+      <p class="pris">149 kr</p>
+      <h3>Omelett med svamp och chorizo</h3>
+      <p>Fluffig omelett p&aring; tre &auml;gg med stekt champinjon, chorizo, ugnsbakad tomat och en
+         friterad mozzarellabol. Serveras med sallad p&aring; radicchio och k&ouml;rsb&auml;rstomat.</p>
+    </div>
+
+    <!-- Tabell med hela prislistan -->
+    <div class="card">
+      <h2>Prislista</h2>
+      <!-- Tabellen har fyra kolumner. Priserna star i de tva sista. -->
+      <table>
+        <caption>Samtliga r&auml;tter och priser</caption>
+        <!-- Rubrikrad med th -->
+        <thead>
+          <tr>
+            <th>Kategori</th>
+            <th>R&auml;tt</th>
+            <th>Normal portion</th>
+            <th>Liten portion</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Dagens</td>
+            <td>Teriyakikyckling med k&aring;lsallad</td>
+            <td>135 kr</td>
+            <td>99 kr</td>
+          </tr>
+          <tr>
+            <td>Grillat</td>
+            <td>Grillad oxfil&eacute;</td>
+            <td>265 kr</td>
+            <td>205 kr</td>
+          </tr>
+          <tr>
+            <td>Grillat</td>
+            <td>Entrec&ocirc;te p&aring; gl&ouml;dhet sten</td>
+            <td>289 kr</td>
+            <td>229 kr</td>
+          </tr>
+          <tr>
+            <td>Pasta</td>
+            <td>Spaghetti carbonara med burrata</td>
+            <td>189 kr</td>
+            <td>139 kr</td>
+          </tr>
+          <tr>
+            <td>Kyckling</td>
+            <td>Friterad kyckling med citronmajonn&auml;s</td>
+            <td>165 kr</td>
+            <td>125 kr</td>
+          </tr>
+          <tr>
+            <td>Vegetariskt</td>
+            <td>Omelett med svamp och tomat</td>
+            <td>149 kr</td>
+            <td>115 kr</td>
+          </tr>
+          <tr>
+            <td>Dessert</td>
+            <td>Jordgubbstrifle</td>
+            <td>89 kr</td>
+            <td>59 kr</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>Alla priser inkluderar moms. Vi tar endast emot kortbetalning och Swish.</p>
+    </div>
+
+  </div>
+
+  <!-- ---------- Hoger kolumn (smal, 25 procent) ---------- -->
+  <div class="rightcolumn">
+
+    <!-- Dessert -->
+    <div class="card">
+      <h2>Dessert</h2>
+      <img src="bilder/dessert-2.jpg" alt="Jordgubbstrifle i glas med vispgr&auml;dde och sm&ouml;rdegssmulor">
+      <p class="pris">89 kr</p>
+      <h3>Jordgubbstrifle</h3>
+      <p>Lager av f&auml;rska jordgubbar, vaniljkr&auml;m, smulad kaka och vispad gr&auml;dde.</p>
+    </div>
+
+    <!-- Dryckeslista -->
+    <div class="card">
+      <h3>Dryck</h3>
+      <img src="bilder/wine-3.jpg" alt="Glas med r&ouml;tt vin och f&auml;rska vindruvor">
+      <ul>
+        <li>Husets r&ouml;da, glas &ndash; 95 kr</li>
+        <li>Husets vita, glas &ndash; 95 kr</li>
+        <li>Flaska vin &ndash; fr&aring;n 395 kr</li>
+        <li>Fat&ouml;l 40 cl &ndash; 79 kr</li>
+        <li>Alkoholfri cider &ndash; 55 kr</li>
+        <li>L&auml;ttdryck och vatten &ndash; 35 kr</li>
+      </ul>
+    </div>
+
+    <!-- Cocktails -->
+    <div class="card">
+      <h3>Veckans cocktail</h3>
+      <img src="bilder/drink-5.jpg" alt="Gr&ouml;n cocktail med f&auml;rsk basilika">
+      <p class="pris">145 kr</p>
+      <p><strong>Basilika &amp; lime.</strong> Gin, f&auml;rskpressad lime, basilika och en skv&auml;tt
+         holunderblomma. Finns &auml;ven alkoholfri f&ouml;r 95 kr.</p>
+    </div>
+
+    <!-- Allergier -->
+    <div class="card">
+      <h3>Allergier</h3>
+      <p>Ber&auml;tta f&ouml;r personalen om du har en allergi, s&aring; anpassar k&ouml;ket r&auml;tten.
+         Vi kan erbjuda:</p>
+      <ul>
+        <li>Glutenfritt</li>
+        <li>Laktosfritt</li>
+        <li>N&ouml;tfritt</li>
+        <li>Vegetariskt och veganskt</li>
+      </ul>
+    </div>
+
+  </div>
+</div>
+
+<!-- ============ SIDFOT ============ -->
+<!-- Sidfoten ar likadan pa alla sidor -->
+<div class="footer">
+
+  <!-- Del 1: adress och kontakt -->
+  <div class="footer-del">
+    <h3>Saffran &amp; Gl&ouml;d</h3>
+    <ul>
+      <li>Storgatan 12</li>
+      <li>411 38 G&ouml;teborg</li>
+      <li>Telefon: 031-123 45 67</li>
+      <li>E-post: info@saffranochglod.se</li>
+    </ul>
+  </div>
+
+  <!-- Del 2: oppettider -->
+  <div class="footer-del">
+    <h3>&Ouml;ppettider</h3>
+    <ul>
+      <li>M&aring;ndag&ndash;torsdag: 11.00&ndash;22.00</li>
+      <li>Fredag: 11.00&ndash;24.00</li>
+      <li>L&ouml;rdag: 13.00&ndash;24.00</li>
+      <li>S&ouml;ndag: 13.00&ndash;20.00</li>
+    </ul>
+  </div>
+
+  <!-- Del 3: sociala medier. Bilden ar en lank som inte leder nagonstans. -->
+  <div class="footer-del">
+    <h3>Sociala medier</h3>
+    <a href="#"><img src="bilder/socm.png" alt="Facebook, X, Instagram och YouTube" class="socialbild"></a>
+  </div>
+
+  <!-- Raden langst ner om vem som ager sidan -->
+  <p class="copyright">&copy; 2026 Saffran &amp; Gl&ouml;d AB &ndash; Alla r&auml;ttigheter f&ouml;rbeh&aring;llna. Webbplats skapad av Naeem Abbas.</p>
+</div>
+
+</body>
+</html>
